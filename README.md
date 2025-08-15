@@ -81,7 +81,9 @@ This line chart tracks monthly sentiment trends in job descriptions, offering in
 pip install -r requirements.txt
 ```
 
-## 🤝 Contact
+## 📬 Contact
 
-Created by [@edwnhsu](https://github.com/edwnhsu). Feel free to reach out for collaboration or questions!
+**Yu-Wei (Edwin) Hsu**  
+📫 GitHub: [@edwnhsu](https://github.com/edwnhsu)  
+📧 Email: edwinhsu@uchicago.edu
 
